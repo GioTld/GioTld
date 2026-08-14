@@ -15,6 +15,7 @@ Focused on backend logic, algorithms, and the tools that run behind the scenes.
 | Project | Description |
 |--------|-------------|
 | [MusicDownloader](https://github.com/GioTld/MusicDownloader) | Go library and CLI tool for downloading music efficiently |
+| [TuneMesh](https://github.com/GioTld/TuneMesh) | Decentralized P2P Network for Music Sharing (Go + libp2p) · WiP |
 ---
 ## 📊 GitHub Activity  
 <div align="center">
