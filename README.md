@@ -15,8 +15,8 @@ Focused on backend logic, algorithms, and the tools that run behind the scenes.
 | Project | Description |
 |--------|-------------|
 | [MusicDownloader](https://github.com/GioTld/MusicDownloader) | Go library and CLI tool for downloading music efficiently |
-| [TuneMesh](https://github.com/GioTld/TuneMesh) | Decentralized P2P Network for Music Sharing (Go + libp2p) · WiP |
-| [Video-ASCII](https://github.com/GioTld/video-ascii) | Go library and CLI tool for rendering video into the terminal with ASCII|
+| [TuneMesh](https://github.com/GioTld/TuneMesh) | Decentralized P2P Network for Music Sharing (Go + libp2p) |
+| [Video-ASCII](https://github.com/GioTld/video-ascii) | CLI tool written in Go for rendering video into the terminal with ASCII - WiP |
 ---
 ## 📊 GitHub Activity  
 <div align="center">
