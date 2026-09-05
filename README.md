@@ -16,7 +16,8 @@ Focused on backend logic, algorithms, and the tools that run behind the scenes.
 |--------|-------------|
 | [MusicDownloader](https://github.com/GioTld/MusicDownloader) | Go library and CLI tool for downloading music efficiently |
 | [TuneMesh](https://github.com/GioTld/TuneMesh) | Decentralized P2P Network for Music Sharing (Go + libp2p) |
-| [Video-ASCII](https://github.com/GioTld/video-ascii) | CLI tool written in Go for rendering video into the terminal with ASCII - WiP |
+| [Video-ASCII](https://github.com/GioTld/video-ascii) | CLI tool written in Go for rendering video into the terminal with ASCII |
+| [Aldea](https://github.com/GioTld/Aldea) |  Self-hosted zero-knowledge P2P storage & compute network in Go |
 ---
 ## 📊 GitHub Activity  
 <div align="center">
